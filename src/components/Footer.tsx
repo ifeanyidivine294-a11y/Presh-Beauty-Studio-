@@ -1,196 +1,118 @@
 import React from 'react';
-import { Crown, Calendar, ArrowRight, MapPin, Clock, Phone, Mail, MessageCircle } from 'lucide-react';
-import { BusinessConfig } from '../data/logistics';
+import { Link } from 'react-router-dom';
+import { STUDIO_CONFIG } from '../config/studioConfig';
 
-interface FooterProps {
-  onBookNow: () => void;
-  businessConfig: BusinessConfig;
-  onNavigate: (tab: string) => void;
-}
-
-export const Footer: React.FC<FooterProps> = ({ onBookNow, businessConfig, onNavigate }) => {
+export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#10030C] border-t border-white/10 text-[#FFF1F6] pt-12 pb-8">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        
-        {/* Banner matching Reference Image (Crown + Ready to look your best? + Book Now button + info) */}
-        <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#2B0C22]/95 via-[#1E0617]/95 to-[#2B0C22]/95 border border-white/15 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-6">
+    <footer className="bg-[#350016] text-[#FFFFFF]">
+      
+      {/* Final Call to Action Banner */}
+      <section className="bg-[#490B29] border-y border-[#E8BD70]/25 py-12 sm:py-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#FFFFFF] tracking-tight text-balance">
+            Ready to Look Your Best?
+          </h2>
+          <p className="text-sm sm:text-base text-[#FFF7F2]/90 max-w-xl mx-auto leading-relaxed">
+            Let Presh Beauty Studio bring out your beauty with elegance and professionalism.
+          </p>
+          <div className="pt-2">
+            <Link
+              to="/booking"
+              className="cta-float inline-flex items-center justify-center px-8 py-3.5 min-h-[44px] rounded-full bg-[#E8BD70] text-[#350016] hover:bg-[#f0cb88] font-semibold text-sm tracking-wide uppercase transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              BOOK YOUR APPOINTMENT
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Studio Directory */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
           
-          {/* Left: Crown & Headline */}
-          <div className="flex items-center gap-4 text-center sm:text-left flex-col sm:flex-row">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#FAD38D]/20 to-[#E01272]/20 border border-[#FAD38D]/40 flex items-center justify-center shrink-0 shadow-[0_0_20px_rgba(250,211,141,0.2)]">
-              <Crown className="w-9 h-9 text-[#FAD38D] fill-[#FAD38D]/80" />
-            </div>
+          <div className="space-y-3">
             <div>
-              <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white leading-tight">
-                Ready to look your best?
-              </h3>
-              <p className="text-xs sm:text-sm text-[#F8DDE8]/80 mt-1">
-                Book now and experience the Presh Beauty difference!
+              <span className="font-serif text-2xl font-bold text-[#E8BD70] block leading-none">
+                Presh
+              </span>
+              <span className="text-[10px] tracking-[0.26em] text-[#E8BD70]/90 uppercase font-medium block mt-1">
+                BEAUTY STUDIO
+              </span>
+            </div>
+            <p className="text-xs text-[#FFF7F2]/80 leading-relaxed">
+              Dedicated to bridal makeup, event makeup, gele tying, and makeup lessons and professional training in {STUDIO_CONFIG.location}.
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="font-serif text-lg font-semibold text-[#E8BD70]">Pages</h3>
+            <ul className="space-y-2 text-xs text-[#FFF7F2]/85">
+              <li><Link to="/" className="hover:text-[#E8BD70] transition-colors">Home</Link></li>
+              <li><Link to="/services" className="hover:text-[#E8BD70] transition-colors">Services</Link></li>
+              <li><Link to="/about" className="hover:text-[#E8BD70] transition-colors">About</Link></li>
+              <li><Link to="/portfolio" className="hover:text-[#E8BD70] transition-colors">Portfolio</Link></li>
+              <li><Link to="/contact" className="hover:text-[#E8BD70] transition-colors">Contact</Link></li>
+              <li><Link to="/booking" className="hover:text-[#E8BD70] transition-colors">Booking</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="font-serif text-lg font-semibold text-[#E8BD70]">Our Services</h3>
+            <ul className="space-y-2 text-xs text-[#FFF7F2]/85">
+              <li><Link to="/booking?service=bridal" className="hover:text-[#E8BD70] transition-colors">Bridal Makeup</Link></li>
+              <li><Link to="/booking?service=event" className="hover:text-[#E8BD70] transition-colors">Event Makeup</Link></li>
+              <li><Link to="/booking?service=gele" className="hover:text-[#E8BD70] transition-colors">Gele Tying</Link></li>
+              <li><Link to="/booking?service=training" className="hover:text-[#E8BD70] transition-colors">Makeup Lessons &amp; Training</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h3 className="font-serif text-lg font-semibold text-[#E8BD70]">Studio Details</h3>
+            <div className="space-y-2 text-xs text-[#FFF7F2]/85">
+              <p>Location: {STUDIO_CONFIG.location}</p>
+              <p>Opening Hours: {STUDIO_CONFIG.openingHours}</p>
+              <p>
+                {STUDIO_CONFIG.contact.whatsappUrl ? (
+                  <a
+                    href={STUDIO_CONFIG.contact.whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-[#E8BD70]"
+                  >
+                    WhatsApp
+                  </a>
+                ) : (
+                  <Link to="/contact" className="underline hover:text-[#E8BD70]">
+                    WhatsApp (Contact Studio)
+                  </Link>
+                )}
+                {' · '}
+                {STUDIO_CONFIG.contact.instagramUrl ? (
+                  <a
+                    href={STUDIO_CONFIG.contact.instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-[#E8BD70]"
+                  >
+                    Instagram
+                  </a>
+                ) : (
+                  <Link to="/contact" className="underline hover:text-[#E8BD70]">
+                    Instagram
+                  </Link>
+                )}
               </p>
             </div>
           </div>
 
-          {/* Center: Book Now Button */}
-          <div>
-            <button
-              onClick={onBookNow}
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#FF1A88] via-[#E01272] to-[#A80050] text-white font-bold text-sm sm:text-base shadow-[0_0_25px_rgba(255,26,136,0.5)] hover:shadow-[0_0_35px_rgba(255,26,136,0.7)] hover:scale-105 active:scale-95 transition cursor-pointer border border-white/20 whitespace-nowrap"
-            >
-              <Calendar className="w-4 h-4" />
-              <span>Book Now</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
-          </div>
-
-          {/* Right: Info snippet matching reference */}
-          <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5 text-xs text-[#F8DDE8]/80 border-t sm:border-t-0 sm:border-l lg:border-l border-white/15 pt-4 sm:pt-0 sm:pl-6">
-            <div className="flex items-center gap-2">
-              <span className="px-2 py-0.5 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/40 text-[#FAD38D] font-bold text-[10px]">
-                15years
-              </span>
-              <span className="text-white font-medium">Excellence in Beauty</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <MapPin className="w-3.5 h-3.5 text-[#FAD38D]" />
-              <span>Asaba, Delta State, Nigeria</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Clock className="w-3.5 h-3.5 text-[#FAD38D]" />
-              <span>8:00 AM – 6:00 PM</span>
-            </div>
-          </div>
-
         </div>
 
-        {/* Brand Columns & Links */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pt-4 border-t border-white/10 text-xs sm:text-sm">
-          
-          {/* Brand Bio */}
-          <div className="space-y-3">
-            <div className="flex items-center gap-2">
-              <Crown className="w-4 h-4 text-[#FAD38D]" />
-              <span className="font-serif text-xl font-bold text-white tracking-wide">
-                Presh Beauty Studio
-              </span>
-            </div>
-            <p className="text-xs text-[#F8DDE8]/75 leading-relaxed">
-              Nigeria's premier luxury bridal glam, traditional gele mastery, pro makeup academy, and handpicked fashion boutique based in Asaba, Delta State.
-            </p>
-            <p className="text-xs text-[#FAD38D] font-medium">
-              Chukwudebe Ifeanyi — Founder & Lead Artist
-            </p>
-          </div>
-
-          {/* Quick Links */}
-          <div className="space-y-2.5">
-            <h4 className="font-serif text-base font-bold text-white">Quick Navigation</h4>
-            <ul className="space-y-1.5 text-xs text-[#F8DDE8]/80">
-              <li>
-                <button onClick={() => onNavigate('home')} className="hover:text-white transition">
-                  Home
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('services')} className="hover:text-white transition">
-                  Studio Services & Gele
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('shop')} className="hover:text-white transition">
-                  Luxury Collection
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('portfolio')} className="hover:text-white transition">
-                  Client Transformations
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('about')} className="hover:text-white transition">
-                  About Our Studio
-                </button>
-              </li>
-            </ul>
-          </div>
-
-          {/* Shop Categories */}
-          <div className="space-y-2.5">
-            <h4 className="font-serif text-base font-bold text-white">Collection Categories</h4>
-            <ul className="space-y-1.5 text-xs text-[#F8DDE8]/80">
-              <li>
-                <button onClick={() => onNavigate('shop')} className="hover:text-[#FAD38D] transition">
-                  Designer Bags & Clutches
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('shop')} className="hover:text-[#FAD38D] transition">
-                  Glam Stilettos & Heels
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('shop')} className="hover:text-[#FAD38D] transition">
-                  Bridal & 18k Gold Jewelry
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('shop')} className="hover:text-[#FAD38D] transition">
-                  Luxury Niche Perfumes
-                </button>
-              </li>
-              <li>
-                <button onClick={() => onNavigate('services')} className="hover:text-[#FAD38D] transition">
-                  Masterclass Academy
-                </button>
-              </li>
-            </ul>
-          </div>
-
-          {/* Direct Contact */}
-          <div className="space-y-2.5">
-            <h4 className="font-serif text-base font-bold text-white">Contact & Bookings</h4>
-            <div className="space-y-2 text-xs text-[#F8DDE8]/80">
-              <a
-                href={`https://wa.me/${businessConfig.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-[#25D366] transition"
-              >
-                <MessageCircle className="w-3.5 h-3.5 text-[#25D366]" />
-                <span>WhatsApp: {businessConfig.phone}</span>
-              </a>
-              <a
-                href={`tel:${businessConfig.phone}`}
-                className="flex items-center gap-2 hover:text-white transition"
-              >
-                <Phone className="w-3.5 h-3.5 text-[#FAD38D]" />
-                <span>{businessConfig.phone}</span>
-              </a>
-              <a
-                href={`mailto:${businessConfig.email}`}
-                className="flex items-center gap-2 hover:text-white transition"
-              >
-                <Mail className="w-3.5 h-3.5 text-[#FAD38D]" />
-                <span className="truncate">{businessConfig.email}</span>
-              </a>
-              <div className="flex items-center gap-2 text-[11px] text-[#F8DDE8]/70 pt-1">
-                <Clock className="w-3.5 h-3.5 text-[#FAD38D]" />
-                <span>Pickup: 6:30 AM – 5:00 PM</span>
-              </div>
-            </div>
-          </div>
-
+        <div className="mt-10 pt-6 border-t border-[#E8BD70]/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FFF7F2]/75">
+          <p>{STUDIO_CONFIG.businessName} &middot; {STUDIO_CONFIG.location}</p>
+          <p className="font-serif italic text-sm text-[#E8BD70]">{STUDIO_CONFIG.tagline}</p>
         </div>
-
-        {/* Bottom Bar with Signature Slogan matching reference image */}
-        <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#F8DDE8]/70">
-          <p>© 2025 Presh Beauty Studio. All Rights Reserved.</p>
-          <p className="font-serif italic text-lg sm:text-xl text-[#FAD38D] tracking-wide">
-            Beauty is Confidence...
-          </p>
-        </div>
-
       </div>
+
     </footer>
   );
 };

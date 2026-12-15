@@ -2,69 +2,54 @@
 
 @layer base {
   :root {
-    --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-    --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --color-burgundy: #350016;
+    --color-plum: #490B29;
+    --color-gold: #E8BD70;
+    --color-cream: #FFF7F2;
+    --color-primary-text: #32101F;
+    --color-white: #FFFFFF;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
   }
 
   body {
-    font-family: var(--font-sans);
-    background-color: #150510;
-    color: #FFF1F6;
+    font-family: var(--font-body);
+    background-color: #350016;
+    color: #FFFFFF;
     overflow-x: hidden;
   }
 
-  h1, h2, h3, .font-serif {
-    font-family: var(--font-serif);
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-heading);
   }
 }
 
-/* Custom scrollbars */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-::-webkit-scrollbar-track {
-  background: #190513;
-}
-::-webkit-scrollbar-thumb {
-  background: #A80050;
-  border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #C21865;
+@keyframes bookingPulse {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.025);
+  }
 }
 
-/* Glass & Glow utilities */
-.glass-panel {
-  background: rgba(36, 12, 28, 0.72);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(248, 221, 232, 0.14);
+.cta-float {
+  animation: bookingPulse 3.6s ease-in-out infinite;
 }
 
-.glass-card {
-  background: rgba(45, 14, 35, 0.65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(240, 220, 229, 0.12);
+@media (prefers-reduced-motion: reduce) {
+  .cta-float {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }
 
-.glass-pill {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-.glow-pink {
-  box-shadow: 0 0 25px -4px rgba(224, 18, 114, 0.45);
-}
-
-.glow-gold {
-  box-shadow: 0 0 25px -4px rgba(234, 179, 79, 0.35);
-}
-
-.neon-border-pink {
-  border: 1px solid #FF2A85;
-  box-shadow: 0 0 16px rgba(255, 42, 133, 0.35), inset 0 0 10px rgba(255, 42, 133, 0.2);
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }

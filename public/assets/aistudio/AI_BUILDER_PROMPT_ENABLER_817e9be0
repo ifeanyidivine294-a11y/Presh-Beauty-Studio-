@@ -1,0 +1,177 @@
+﻿CRITICAL INSTRUCTION: SIMPLIFY AND COMPLETE UNIDEL CONNECT GOOGLE SHEETS INTEGRATION
+
+
+I want you to inspect and repair the existing UNIDEL Connect website. Do not rebuild the website or redesign anything.
+
+
+1. REMOVE UNNECESSARY ENVIRONMENT VARIABLES AND BACKEND REQUIREMENTS
+
+
+My project is using Google Sheets as its ONLY database.
+
+
+Remove all unnecessary dependencies and configuration requirements relating to:
+
+
+- Firebase
+- Supabase
+- Other external databases
+- Unnecessary API keys
+- Unnecessary authentication services
+- Unnecessary environment variables
+- Any configuration that is not required for the Google Sheets integration.
+
+
+I do not want the project to keep asking me to enter unrelated environment variables before I can continue.
+
+
+Specifically, investigate the existing "VITE_GOOGLE_..." environment variable requirement shown in the development interface. Identify exactly what it is used for.
+
+
+If it is an unnecessary or outdated dependency, remove it properly from the application code and configuration. Do not simply hide the warning.
+
+
+If it is required for the Google Sheets connection, replace the dependency with a simple, properly configured Google Apps Script integration that does not require unnecessary secrets or additional backend services.
+
+
+2. USE MY EXISTING GOOGLE SPREADSHEET
+
+
+This is the actual Google Sheets database for the project:
+
+
+https://docs.google.com/spreadsheets/d/1RNpmwcNwtBlHfjWvbeGdHXdF_QHkjVFoDVWxnkjjJBc/edit?usp=drivesdk
+
+
+Use this exact spreadsheet. Do not create a different database or replace it with another service.
+
+
+Inspect its integration and ensure that the existing forms send their submissions to this spreadsheet through Google Apps Script.
+
+
+3. PROVIDE THE GOOGLE APPS SCRIPT CONNECTION
+
+
+If the existing Apps Script integration is missing or incomplete:
+
+
+- Create the necessary Google Apps Script code.
+- Configure it to write form submissions into the spreadsheet above.
+- Provide the complete Apps Script code.
+- Explain exactly how to deploy it as a Web App.
+- Provide the actual deployed Web App URL after deployment, if it is available.
+- Identify the exact URL the website must use.
+- Do not invent a deployment URL or pretend deployment has happened when it has not.
+
+
+I want the necessary Google Sheets connection clearly displayed in your final report so I can identify and configure it easily.
+
+
+4. MAKE EVERY EXISTING FORM FUNCTIONAL
+
+
+Inspect every existing form, including Student Welfare, complaints, feedback, suggestions, enquiries and other submission forms.
+
+
+Ensure that:
+
+
+- Every input accepts information.
+- Dropdowns work.
+- Submit buttons actually submit.
+- Required fields are validated.
+- Submissions are transmitted to Google Apps Script.
+- Every successful submission creates a new row in the correct worksheet.
+- Existing records are never overwritten.
+- Each submission receives a unique reference number and timestamp.
+- The website does not display a success message until Google Sheets has actually received the submission.
+
+
+After a successful submission, display a professional animated confirmation:
+
+
+"Your submission has been received successfully. It will be reviewed by the appropriate team and, where necessary, referred to the relevant authority for consideration."
+
+
+Display the submission reference number.
+
+
+If submission fails, explain the problem clearly and preserve the information entered so the student can try again.
+
+
+5. ADMINISTRATIVE DASHBOARD
+
+
+Ensure the existing administrative dashboard retrieves the submitted records from the same Google Sheets database.
+
+
+Authorised administrators should be able to review submissions and update their review status securely.
+
+
+Do not expose private spreadsheet records or administrative access to ordinary visitors.
+
+
+6. TEST EVERYTHING
+
+
+Do not make appearance-only changes.
+
+
+Actually test the complete process:
+
+
+1. Open the website.
+2. Fill in a form.
+3. Submit it.
+4. Confirm that the submission reaches Google Apps Script.
+5. Confirm that a new record appears in the correct Google Sheets worksheet.
+6. Confirm that the website displays the correct success or failure message.
+7. Confirm that the administrative dashboard can retrieve the record through authorised access.
+
+
+If a deployment or permission step requires my intervention, clearly identify it and provide the exact steps.
+
+
+Do not claim that anything has been tested successfully unless you have verified it.
+
+
+7. PRESERVE THE EXISTING WEBSITE
+
+
+Do not change the existing:
+
+
+- Design and layout
+- Colours and branding
+- University logo
+- Pages and navigation
+- Website content
+- Images
+- Animations
+- Responsive mobile layout
+
+
+Only repair the technical configuration, Google Sheets integration and form functionality.
+
+
+FINAL REQUIREMENT
+
+
+I want a clean, functional UNIDEL Connect website using Google Sheets as its only database.
+
+
+Remove unnecessary backend requirements and environment-variable prompts. Make the existing forms work properly, ensure records reach my actual spreadsheet, and make the submission confirmation reliable.
+
+
+At the end, show me:
+
+
+1. What unnecessary configurations you removed.
+2. What you repaired.
+3. The complete Google Apps Script code, if required.
+4. The Google Apps Script deployment URL, once actually deployed.
+5. Whether a real test submission appeared in my spreadsheet.
+6. Any remaining steps I must complete myself.
+
+
+Do not stop at describing what should work. Implement everything you can and clearly identify anything that still requires my action.

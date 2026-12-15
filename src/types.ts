@@ -1,74 +1,99 @@
-export type ProductCategory = 'Bags' | 'Shoes' | 'Jewelry' | 'Perfumes';
+export type ServiceId = 'bridal' | 'event' | 'gele' | 'training';
 
-export interface Product {
-  id: string;
-  name: string;
-  category: ProductCategory;
-  price: number;
-  image: string;
-  colors: { name: string; hex: string }[];
-  defaultColor: string;
-  sizes?: string[]; // for shoes
+export interface BeautyService {
+  id: ServiceId;
+  title: string;
+  shortTagline: string;
   description: string;
-  featured?: boolean;
+  highlights: string[];
+  image: string;
+  imageAlt: string;
+  priceDisplay: string;
 }
 
-export interface StudioService {
+export type PortfolioCategory =
+  | 'All Looks'
+  | 'Bridal'
+  | 'Event Glam'
+  | 'Traditional'
+  | 'Gele'
+  | 'Natural Makeup';
+
+export interface PortfolioLook {
   id: string;
   title: string;
-  tagline: string;
-  price: number;
-  duration: string;
-  iconName: 'Crown' | 'Sparkles' | 'Star' | 'GraduationCap' | 'Heart' | 'Scissors';
-  description: string;
-  features: string[];
-  image?: string;
-  category: 'Bridal' | 'Event' | 'Gele' | 'Training';
-}
-
-export interface CartItem {
-  cartId: string;
-  itemId: string;
-  name: string;
-  category: string;
-  price: number;
+  category: Exclude<PortfolioCategory, 'All Looks'>;
   image: string;
-  color?: string;
-  size?: string;
-  quantity: number;
-  itemType: 'product' | 'service';
+  alt: string;
+  caption: string;
 }
 
-export interface OrderBookingState {
-  // Booking or shopping mode
-  orderType: 'service' | 'product';
-  occasionType: 'personal' | 'large'; // 'Personal Makeup' | 'Large Occasion'
-  
-  // Customer Details
+export type BookingCategory = 'Personal Beauty Booking' | 'Occasion / Group Booking';
+
+export type LocationMode = 'travel' | 'studio';
+
+export interface BookingRecord {
+  reference: string;
+  submittedAt: string;
+  status: 'Pending Studio Confirmation';
+  flowType: 'beauty-appointment' | 'training-application';
+  bookingCategory: BookingCategory;
+  serviceId: ServiceId;
+  serviceTitle: string;
+  customer: {
+    fullName: string;
+    email: string;
+    phone: string;
+  };
+  personalDetails?: {
+    purpose: string;
+    preferredStyle: string;
+    preferredDate: string;
+    additionalPreferences: string;
+  };
+  groupDetails?: {
+    occasionType: string;
+    eventDate: string;
+    eventLocation: string;
+    makeupPeopleCount: string;
+    gelePeopleCount: string;
+    servicesRequired: string[];
+    preferredArrivalTime: string;
+    additionalRequirements: string;
+  };
+  locationDetails?: {
+    mode: LocationMode;
+    address?: string;
+    city?: string;
+    state?: string;
+    landmark?: string;
+    directions?: string;
+    preferredArrivalTime?: string;
+    studioDate?: string;
+    studioTime?: string;
+    peopleAttending?: string;
+  };
+  trainingDetails?: {
+    residentialAddress: string;
+    ageRange: string;
+    previousExperience: string;
+    skillLevel: string;
+    trainingInterests: string[];
+    reasonForLearning: string;
+    trainingPreference: 'Personal Makeup Training' | 'Professional Makeup Training' | 'Both Personal & Professional';
+    preferredStartDate: string;
+    referralSource: string;
+    hasMakeupKit: 'Yes' | 'No';
+    additionalExpectations: string;
+  };
+}
+
+export interface ContactEnquiry {
+  reference: string;
+  submittedAt: string;
   fullName: string;
-  phoneNumber: string;
   email: string;
-  homeAddress: string;
-  
-  // Item/Service Details
-  serviceId?: string;
-  productCategory: ProductCategory | 'Services';
-  productName: string;
-  selectedColor: string;
-  shoeSize: string;
-  quantity: number;
-  qualityGrade: 'Standard' | 'Premium';
-  additionalNotes: string;
-
-  // Delivery / Studio visit
-  deliveryMethod: 'waybill' | 'pickup';
-  destinationState: string;
-  destinationTown: string;
-  waybillAddress: string;
-  nearestBusStop: string;
-  pickupDate: string;
-  pickupTime: string;
-
-  // Multiple items if from Cart Checkout
-  cartItems?: CartItem[];
+  phone: string;
+  subject: string;
+  message: string;
 }

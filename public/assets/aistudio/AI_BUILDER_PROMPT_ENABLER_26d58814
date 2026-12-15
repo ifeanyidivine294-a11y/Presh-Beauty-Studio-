@@ -1,0 +1,835 @@
+﻿MASTER DEVELOPMENT INSTRUCTION — PRESH BEAUTY STUDIO
+
+
+1. YOUR ROLE
+
+
+Act as an internationally recognised senior UI/UX designer, luxury beauty-brand strategist, creative director, senior frontend engineer, backend developer, and conversion-focused website architect.
+
+
+You are responsible for transforming the supplied Presh Beauty Studio mobile UI reference into a complete, professional, responsive, production-quality website.
+
+
+Do not approach this as a basic website template exercise. Think like an experienced digital agency creating a premium online presence for an established beauty brand.
+
+
+Study the supplied UI reference carefully. Use its visual direction, colour palette, typography, photography style, spacing, and overall atmosphere as the design foundation. Improve its usability and responsiveness where necessary.
+
+
+2. BUSINESS IDENTITY
+
+
+Business name: Presh Beauty Studio
+Location: Asaba, Delta State, Nigeria
+Opening hours: 8:00 AM – 6:00 PM
+
+
+The business offers ONLY these four services:
+
+
+1. Bridal Makeup
+2. Event Makeup
+3. Gele Tying
+4. Makeup Lessons and Professional Training
+
+
+IMPORTANT: This is exclusively a makeup and beauty studio.
+
+
+Do not introduce clothing, shoes, handbags, fashion retail, accessories, shopping carts, unrelated products, or unrelated services.
+
+
+Never invent:
+
+
+- Business owner's name or qualifications.
+- Years of professional experience.
+- Customer reviews or testimonials.
+- Business achievements.
+- Confirmed service prices.
+- Phone numbers or social media accounts.
+
+
+Use editable placeholders wherever real business information is unavailable.
+
+
+3. DESIGN DIRECTION
+
+
+Create a premium, feminine, elegant, editorial, and luxurious visual experience.
+
+
+Use this exact brand palette:
+
+
+- Deep Burgundy: #350016
+- Dark Plum: #490B29
+- Champagne Gold: #E8BD70
+- Elegant Cream: #FFF7F2
+- Primary Text: #32101F
+- White: #FFFFFF
+
+
+Typography:
+
+
+- Playfair Display for headings.
+- Poppins for body text, navigation, and buttons.
+
+
+The website should feel like a professionally art-directed beauty brand, not a generic AI-generated website.
+
+
+Use:
+
+
+- Strong visual hierarchy.
+- Beautiful editorial layouts.
+- Premium photography.
+- Balanced whitespace.
+- Carefully selected image crops.
+- Refined borders and subtle gold accents.
+- Burgundy and plum sections contrasted with elegant cream sections.
+- Smooth, restrained transitions.
+
+
+Avoid:
+
+
+- Excessive gradients.
+- Neon colours.
+- Overdone shadows and glow.
+- Crowded layouts.
+- Generic white-card website designs.
+- Cheap-looking decorative elements.
+- Excessive animations.
+
+
+4. STRICT NO-ICON POLICY
+
+
+Do not use icons anywhere on the website.
+
+
+This includes:
+
+
+- Font Awesome.
+- Lucide.
+- Material Icons.
+- SVG icons.
+- Emoji.
+- Unicode pictograms.
+- Social media icons.
+- Hamburger icons.
+- Decorative icon fonts.
+
+
+Use text labels instead.
+
+
+For example:
+
+
+- WhatsApp
+- Instagram
+- MENU
+- Contact
+- Book Now
+
+
+The entire interface must remain icon-free.
+
+
+5. MOBILE-FIRST DESIGN REQUIREMENTS
+
+
+The supplied reference is a vertical mobile design concept. Build the actual website specifically for mobile users first.
+
+
+Do not simply shrink a desktop website to fit a phone.
+
+
+Design and test for:
+
+
+- 360px
+- 375px
+- 390px
+- 414px
+- 430px
+
+
+Also support tablets, laptops, and large desktop screens.
+
+
+On mobile:
+
+
+- Use a clean compact header.
+- Display the brand name clearly.
+- Use a text-based MENU control, never a hamburger icon.
+- Make the navigation easy to open and close.
+- Use appropriately sized buttons.
+- Stack service cards vertically or in a carefully designed responsive grid.
+- Ensure headings wrap naturally.
+- Avoid tiny text.
+- Avoid horizontal scrolling.
+- Keep images properly cropped.
+- Make all interactive elements easy to tap.
+
+
+The mobile layout must look intentionally designed, not compressed.
+
+
+6. WEBSITE STRUCTURE
+
+
+Build these pages:
+
+
+1. Home — /
+2. Services — /services
+3. About — /about
+4. Portfolio — /portfolio
+5. Contact — /contact
+6. Booking — /booking
+
+
+The header should contain text navigation:
+
+
+Presh Beauty Studio | Home | Services | About | Portfolio | Contact | Book Now
+
+
+On mobile, use a compact text-based MENU control.
+
+
+All navigation links must work correctly.
+
+
+7. HOMEPAGE
+
+
+Hero section
+
+
+Use a striking, realistic photograph of a beautifully made-up Nigerian bride.
+
+
+Main heading:
+
+
+Presh Beauty Studio
+
+
+Supporting text:
+
+
+Expert makeup, flawless beauty and professional beauty services designed to make every woman feel confident and elegant.
+
+
+Tagline:
+
+
+LOOK RADIANT • FEEL CONFIDENT
+
+
+Buttons:
+
+
+- BOOK NOW — navigate to /booking.
+- EXPLORE OUR SERVICES — navigate to /services.
+
+
+The hero must feel luxurious, visually powerful, and professionally composed.
+
+
+Services preview
+
+
+Display the four services with beautiful photography:
+
+
+- Bridal Makeup
+- Event Makeup
+- Gele Tying
+- Makeup Lessons
+
+
+Each service should have a short description and a working booking button.
+
+
+About preview
+
+
+Introduce Presh Beauty Studio and provide a Learn More button linking to /about.
+
+
+Use an editable owner/studio photograph placeholder until a real image is supplied.
+
+
+Portfolio preview
+
+
+Show a beautiful selection of makeup transformations.
+
+
+Provide a button linking to /portfolio.
+
+
+Final call to action
+
+
+Heading:
+
+
+Ready to Look Your Best?
+
+
+Supporting text:
+
+
+Let Presh Beauty Studio bring out your beauty with elegance and professionalism.
+
+
+Button:
+
+
+BOOK YOUR APPOINTMENT
+
+
+Link to /booking.
+
+
+8. SERVICES PAGE
+
+
+Create a dedicated section for each of the four services.
+
+
+Bridal Makeup
+
+
+Include traditional wedding makeup, white wedding makeup, bridal party makeup, and touch-up arrangements.
+
+
+Event Makeup
+
+
+Include birthday makeup, dinner events, parties, photoshoots, and special occasions.
+
+
+Gele Tying
+
+
+Include traditional, bridal, and event gele styling.
+
+
+Makeup Lessons and Professional Training
+
+
+Include beginner lessons, personal makeup education, practical techniques, and professional training.
+
+
+Each service must have:
+
+
+- A suitable photograph.
+- A clear description.
+- A professional layout.
+- A working booking CTA.
+
+
+Do not invent prices. Use "Contact us for pricing" until actual prices are provided.
+
+
+9. ABOUT PAGE
+
+
+Heading:
+
+
+More Than Makeup. A Beautiful Experience.
+
+
+Introduce the studio, its approach to beauty, and its commitment to helping clients feel confident and elegant.
+
+
+Include:
+
+
+- Studio introduction.
+- Owner profile section.
+- Editable owner name and biography.
+- Replaceable owner photograph.
+- Attention to detail.
+- Personalised beauty services.
+- Professional approach.
+- Creativity and quality.
+- Customer satisfaction.
+
+
+Never create a fictional biography or claim qualifications that have not been supplied.
+
+
+10. PORTFOLIO PAGE
+
+
+Create a premium visual gallery.
+
+
+Categories:
+
+
+- All Looks
+- Bridal
+- Event Glam
+- Traditional
+- Gele
+- Natural Makeup
+
+
+Use realistic, high-quality photographs of Nigerian women and makeup styles.
+
+
+Implement:
+
+
+- Responsive image grid.
+- Category filtering.
+- Click-to-enlarge lightbox.
+- Smooth transitions.
+- Descriptive image alt text.
+
+
+Do not repeat the same photograph unnecessarily.
+
+
+11. CONTACT PAGE
+
+
+Display:
+
+
+- Presh Beauty Studio.
+- Asaba, Delta State, Nigeria.
+- Opening hours: 8:00 AM – 6:00 PM.
+- Configurable WhatsApp contact.
+- Configurable social media links.
+
+
+Do not invent contact information.
+
+
+The contact form must NOT automatically appear when the page loads.
+
+
+Initially show a clean introduction and a button:
+
+
+CONTACT THE STUDIO
+
+
+Only after the visitor clicks this button should the contact form appear.
+
+
+Contact form fields:
+
+
+- Full Name.
+- Email.
+- Phone Number.
+- Subject.
+- Message.
+
+
+12. BOOKING PAGE — IMPORTANT
+
+
+Booking must be a dedicated, professionally designed workflow.
+
+
+When a visitor opens /booking, do not immediately display a long form.
+
+
+First show:
+
+
+Heading:
+Let's Create Your Perfect Beauty Experience.
+
+
+Supporting text:
+Tell us what you need, and let us help you plan your beauty appointment.
+
+
+Button:
+START BOOKING
+
+
+Only after clicking START BOOKING should the multi-step booking process begin.
+
+
+Booking workflow
+
+
+Step 1: Booking category
+
+
+- Personal Beauty Booking.
+- Occasion / Group Booking.
+
+
+Step 2: Service selection
+
+
+- Bridal Makeup.
+- Event Makeup.
+- Gele Tying.
+- Makeup Lessons / Training.
+
+
+If a visitor comes from a particular service page, automatically preselect that service.
+
+
+Step 3: Customer details
+
+
+- Full name.
+- Email.
+- Phone number.
+
+
+Step 4: Conditional questions
+
+
+For personal bookings:
+
+
+- Purpose of booking.
+- Preferred makeup style.
+- Preferred date.
+- Additional preferences.
+
+
+For group bookings:
+
+
+- Occasion type.
+- Event date.
+- Event location.
+- Number of people requiring makeup.
+- Number requiring gele.
+- Services required.
+- Preferred artist arrival time.
+- Additional requirements.
+
+
+Step 5: Service location
+
+
+Allow customers to choose:
+
+
+A. Artist travels to the customer.
+
+
+Collect:
+
+
+- Address.
+- City.
+- State.
+- Landmark.
+- Directions.
+- Preferred arrival time.
+
+
+B. Customer visits the studio.
+
+
+Collect:
+
+
+- Preferred date.
+- Preferred time.
+- Number of people attending.
+
+
+Do not request travel addresses when the customer is visiting the studio.
+
+
+Training application workflow
+
+
+If the visitor selects Makeup Lessons / Training, use a separate training application flow.
+
+
+Collect:
+
+
+- Full name.
+- Phone number.
+- Email.
+- Residential address.
+- Age range (optional).
+- Previous experience.
+- Skill level.
+- Training interests.
+- Reason for learning.
+- Personal or professional training preference.
+- Preferred start date.
+- Referral source.
+- Whether the applicant has a makeup kit.
+- Additional expectations.
+
+
+Training interests may include:
+
+
+- Basic makeup.
+- Bridal makeup.
+- Traditional makeup.
+- Event makeup.
+- Gele tying.
+- Professional techniques.
+- Complete training.
+
+
+Review and submission
+
+
+Before submission:
+
+
+- Display a summary.
+- Allow the customer to edit answers.
+- Validate all required fields.
+- Generate a unique booking reference.
+- Save the request securely.
+- Display a confirmation screen.
+
+
+The confirmation must explain that the request has been received and that the studio will contact the customer to confirm availability.
+
+
+Do not falsely claim that an appointment is confirmed merely because a form was submitted.
+
+
+13. FORM DISPLAY RULE — VERY IMPORTANT
+
+
+Do not place large forms permanently on:
+
+
+- Homepage.
+- Services page.
+- About page.
+- Contact page.
+- Initial booking page.
+
+
+Forms should only appear after the visitor deliberately clicks the relevant CTA.
+
+
+Keep the initial page experience clean, elegant, and visually focused.
+
+
+14. CTA ANIMATIONS
+
+
+Important buttons should have subtle, premium motion.
+
+
+Use a gentle floating animation, slight scale change, and refined hover transition.
+
+
+Example:
+
+
+@keyframes bookingPulse {
+0%, 100% {
+transform: translateY(0) scale(1);
+}
+50% {
+transform: translateY(-3px) scale(1.025);
+}
+}
+
+
+Keep the animation restrained.
+
+
+Respect prefers-reduced-motion.
+
+
+Do not make the entire website move unnecessarily.
+
+
+15. PHOTOGRAPHY REQUIREMENTS
+
+
+Photography is one of the most important parts of this website.
+
+
+Use realistic, premium beauty photography featuring Nigerian women.
+
+
+Required assets:
+
+
+- hero-bride.png
+- service-bridal.png
+- service-event.png
+- service-gele.png
+- service-training.png
+- owner.png
+- gallery-01.png
+- gallery-02.png
+- gallery-03.png
+- gallery-04.png
+
+
+Photographs should have:
+
+
+- Realistic skin texture.
+- Natural facial proportions.
+- Professional makeup details.
+- Proper lighting.
+- High resolution.
+- Appropriate composition.
+- Premium beauty editorial quality.
+
+
+Avoid obvious AI-generated faces, plastic-looking skin, distorted hands, unrealistic makeup, and repeated images.
+
+
+Do not present a generated model as the actual business owner. Keep the owner image replaceable until a real photograph is supplied.
+
+
+16. TECHNICAL IMPLEMENTATION
+
+
+Use a modern, maintainable architecture.
+
+
+Preferred stack:
+
+
+- React.
+- TypeScript.
+- Tailwind CSS or clean modular CSS.
+- React Router.
+- Firebase if supported and properly configured.
+
+
+Create reusable components and a central configuration file for:
+
+
+- Business name.
+- WhatsApp number.
+- Telephone.
+- Location.
+- Opening hours.
+- Social media links.
+- Service prices.
+- Owner information.
+
+
+Never expose private credentials in frontend code.
+
+
+If Firebase is used:
+
+
+- Configure secure database access.
+- Validate submissions.
+- Prevent unauthorised access.
+- Store booking requests securely.
+
+
+Booking records should support:
+
+
+- Unique reference.
+- Booking category.
+- Customer details.
+- Selected services.
+- Event details.
+- Number of people.
+- Service location.
+- Preferred date and time.
+- Training details where applicable.
+- Additional notes.
+- Submission timestamp.
+- Booking status.
+
+
+17. PERFORMANCE AND SEO
+
+
+Implement:
+
+
+- Responsive image optimisation.
+- Lazy loading.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Descriptive image alt text.
+- SEO page titles and descriptions.
+- Open Graph metadata.
+- Accessible forms.
+- Keyboard-friendly navigation.
+- Fast loading.
+- Mobile performance optimisation.
+- No horizontal overflow.
+
+
+Only use verified business information in LocalBusiness structured data.
+
+
+18. FINAL QUALITY CONTROL
+
+
+Before declaring the project complete, test:
+
+
+1. Every navigation link.
+2. Every booking CTA.
+3. Every service CTA.
+4. The hidden contact form.
+5. The multi-step booking workflow.
+6. The training application workflow.
+7. Form validation.
+8. Booking submission.
+9. Portfolio filtering and lightbox.
+10. Mobile navigation.
+11. Responsive layouts.
+12. Image loading.
+13. All text and button readability.
+14. No icons anywhere.
+15. No unrelated products or services.
+16. No invented business information.
+
+
+Test on mobile, tablet, and desktop.
+
+
+Do not leave nonfunctional buttons, empty sections, broken links, or placeholder functionality disguised as completed features.
+
+
+FINAL INSTRUCTION
+
+
+Build a complete, polished, premium website for Presh Beauty Studio using the supplied mobile UI image as the visual reference.
+
+
+Prioritise realistic beauty photography, exceptional mobile usability, refined typography, a luxurious burgundy-and-champagne visual identity, and a smooth booking experience.
+
+
+The finished result must look and behave like a professionally developed beauty-studio website—not merely a static mockup.
+
+
+Do not compromise the makeup-only business identity or the no-icons rule.
